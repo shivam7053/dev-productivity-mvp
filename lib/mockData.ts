@@ -2,7 +2,7 @@
 import { Developer, Issue, PullRequest, Deployment, Bug } from "@/types";
 
 export const developers: Developer[] = [
-  { id: "dev-1", name: "Alex Chen", role: "Senior Frontend Engineer", team: "Growth" },
+  { id: "dev-1", name: "Alex Chen", role: "IC", title: "Senior Frontend Engineer", team: "Growth", email: "alex@example.com" },
 ];
 
 export const issues: Issue[] = [

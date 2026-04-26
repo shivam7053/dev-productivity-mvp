@@ -32,7 +32,10 @@ export const TeamTable = ({ data, onEditDev }: TeamTableProps) => (
         <tbody className="divide-y divide-slate-100">
           {data.map(({ developer, metrics }) => (
             <tr key={developer.id} className="hover:bg-slate-50 transition-colors">
-              <td className="px-6 py-4 font-medium text-slate-900">{developer.name}</td>
+              <td className="px-6 py-4">
+                <div className="font-medium text-slate-900">{developer.name}</div>
+                <div className="text-[10px] text-slate-500 font-bold uppercase tracking-tight">{developer.title}</div>
+              </td>
               <td className="px-6 py-4 text-slate-700">{metrics.prThroughput} PRs</td>
               <td className="px-6 py-4 text-slate-700">{metrics.cycleTime}d</td>
               <td className="px-6 py-4 text-slate-700">{metrics.leadTimeForChanges}d</td>

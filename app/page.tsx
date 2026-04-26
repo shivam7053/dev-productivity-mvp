@@ -270,6 +270,14 @@ export default function DeveloperDashboard() {
                   onChange={(e) => setEditingDev({...editingDev, name: e.target.value})}
                 />
               </div>
+              <div>
+                <label className="text-[10px] font-black text-slate-700 uppercase tracking-widest">Job Title</label>
+                <input 
+                  className="w-full p-3 rounded-xl border border-slate-200 mt-1 outline-none focus:border-indigo-500 text-slate-900 font-medium"
+                  value={editingDev.title || ''}
+                  onChange={(e) => setEditingDev({...editingDev, title: e.target.value})}
+                />
+              </div>
               <div className="grid grid-cols-3 gap-3">
                 <div>
                   <label className="text-[10px] font-black text-slate-700 uppercase tracking-widest">Throughput</label>
@@ -308,6 +316,7 @@ export default function DeveloperDashboard() {
                 >
                   <option value="IC">Individual Contributor</option>
                   <option value="Manager">Manager</option>
+                  <option value="Admin">Admin</option>
                 </select>
               </div>
               <div>

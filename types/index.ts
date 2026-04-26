@@ -4,6 +4,7 @@ export interface Developer {
   id: string;
   name: string;
   role: 'IC' | 'Manager' | 'Admin';
+  title?: string;
   team: string;
   avatarUrl?: string;
   email: string;
